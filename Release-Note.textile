@@ -73,18 +73,19 @@ Release Note
 10. 각종 업그레이트, 테크트리의 Type을 정리해야 한다.
 11. 적의 메인 베이스를 못찾았을때 를 대비 해야 한다.(모든 기능이 수행 안됨)
 12. 오버로드 회피
-
+<pre><code>
     for(Region region : BWTA.getRegions())
 		for(Chokepoint Chokepoint : region.getChokepoints())
 			List<Position> chokes.add(Chokepoint)
-			
+</code></pre>			
 13. 본진, 앞마당 defence시에 활용
-
+<pre><code>
 	for(Unit enemyUnit : MyBotModule.Broodwar.enemy().getUnits()) {
 		tempDistance = unit.getDistance(enemyUnit.getPosition());
 		if (tempDistance < 6 * Config.TILE_SIZE) {
 			nearEnemyUnitPosition = enemyUnit.getPosition();
 		}
+</code></pre>
 14. 히드라 회피시에 본진과 가장 가까운 다른 히드라로 moveattack한다.
 15. 정찰 일꾼 복귀 후, 다시 미네럴 일꾼으로 변하지 않는 오류 발생(basic bot 에러)
 
