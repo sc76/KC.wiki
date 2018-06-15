@@ -1,3 +1,3 @@
 > **StrategyManager.java:**
 
-> - if(closesAttackUnitFromEnemyMainBase != null && unit.getDistance(enemyMainBaseLocation.getPoint()) > 1500){
+> - if(closesAttackUnitFromEnemyMainBase != null && unit.getDistance(enemyMainBaseLocation.getPoint()) > 1300){
