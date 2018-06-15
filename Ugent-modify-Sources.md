@@ -1,14 +1,14 @@
 ## <i class="icon-file"></i> StrategyManager.java 
 
-#### `if(closesAttackUnitFromEnemyMainBase != null 
-&& unit.getDistance(enemyMainBaseLocation.getPoint()) > 1300){
-`
+#### `if(closesAttackUnitFromEnemyMainBase != null `
+`&& unit.getDistance(enemyMainBaseLocation.getPoint()) > 1300){`
+
 
 
 ----
 
-#### `public static int BuildingDefenseTowerSpacing = 0; // sc76.choi 0 -> 3 조정
-`
+#### `public static int BuildingDefenseTowerSpacing = 0; // sc76.choi 0 -> 3 조정`
+
 
 
 --------
