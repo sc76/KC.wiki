@@ -4,9 +4,10 @@
 
 ##### controlCombatUnitType1
 `
+			if(combatState == CombatState.attackStarted){
 				// sc76.choi 가장 가까운 공격 유닛(히드라)의 위치를 찾아 오버로드가 따라가게 한다.	
 				if(closesAttackUnitFromEnemyMainBase != null 
-						&& unit.getDistance(enemyMainBaseLocation.getPoint()) > 1300){
+						&& unit.getDistance(new Position(2000, 2000)) > 900){
 					targetPosition = enemyMainBaseLocation.getPosition();
 				}else{
 					targetPosition = closesAttackUnitFromEnemyMainBase.getPosition();
