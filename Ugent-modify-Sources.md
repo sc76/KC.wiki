@@ -2,6 +2,16 @@
 
 ##### `if(closesAttackUnitFromEnemyMainBase != null && unit.getDistance(enemyMainBaseLocation.getPoint()) > 1300){`
 
+##### controlCombatUnitType1
+`
+				// sc76.choi 가장 가까운 공격 유닛(히드라)의 위치를 찾아 오버로드가 따라가게 한다.	
+				if(closesAttackUnitFromEnemyMainBase != null 
+						&& unit.getDistance(enemyMainBaseLocation.getPoint()) > 1300){
+					targetPosition = enemyMainBaseLocation.getPosition();
+				}else{
+					targetPosition = closesAttackUnitFromEnemyMainBase.getPosition();
+				}
+`
 
 ##### `				// sc76.choi 방어 모드시에 만약 성큰이 지어졌다면 그쪽으로 이동한다. 방어에 약간의 우세한 전략 
 				// sc76.choi 앞마당으로 부터 가장 가까운 성큰이기 때문에 좀더 미세한 판단이 필요하다.
