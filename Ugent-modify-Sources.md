@@ -4,6 +4,8 @@
 
 ----
 
+> - public static int BuildingDefenseTowerSpacing = 0; // sc76.choi 0 -> 3 조정
+
 
 
 --------
