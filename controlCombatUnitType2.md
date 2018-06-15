@@ -12,6 +12,15 @@
 						`&& unit.getHitPoints() > 10`
 						`){`
 					`targetPosition = enemyMainBaseLocation.getPosition();`
+
+					`// sc76.choi Config.TILE_SIZE*3 거리 만큼 적이 있으면 공격을 하지 않는다. 도망갈때의 포지션 만큼 이동을 계속 한다.`
+					`for(Unit who : unit.getUnitsInRadius(Config.TILE_SIZE*3)){`
+						`if(who.getPlayer() == enemyPlayer`
+								`&& who.canAttack()){`
+							`return true;`
+						`}`
+					`}`
+
 					`commandUtil.attackMove(unit, targetPosition);`
 				`}`
 				`// 도망 갈때는`
