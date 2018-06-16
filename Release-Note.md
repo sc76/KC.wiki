@@ -1,5 +1,4 @@
-Release Note
-----
+
 ##### 2018-06-16 : <기능추가>
 controlCombatUnitType2(Unit)
 >히드라 cooldown 시간을 이용한 침 뿌리고, 도망가기 개선
