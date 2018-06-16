@@ -1,4 +1,4 @@
-#### **미네랄이 남고 있어도, 해당 상위 큐의 Type이 충족되지 않으면 빌드큐에 넣지 못한다.**
+**미네랄이 남고 있어도, 해당 상위 큐의 Type이 충족되지 않으면 빌드큐에 넣지 못한다.**
 > Basic Bot의 버그
 
 ### 긴급 - getClosestCanAttackUnitTypeToTarget 수정해야 한다. APM 폭주
