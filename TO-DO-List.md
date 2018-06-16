@@ -5,31 +5,31 @@
 
 ### 공격, 방어 상태 정리 예를 들면, 한참 공격 가고 있는데, 앞마당에 적군 특공대 진입
 
-######  사거리 정리 http://www.todayhumor.co.kr/board/view.php?table=humorbest&no=85755
+###  사거리 정리 http://www.todayhumor.co.kr/board/view.php?table=humorbest&no=85755
 
-###### handleGasWorkers의 가스 보정 분기 시점
+### handleGasWorkers의 가스 보정 분기 시점
 
-###### 가스 채취 드론 리밸런싱이 잘 안됨
+### 가스 채취 드론 리밸런싱이 잘 안됨
 
-###### Lair가 가끔 중복 건설된다.
+### Lair가 가끔 중복 건설된다.
 
-###### isTimeToStartElimination가 true가 되지 못하는 경우가 있다.
+### isTimeToStartElimination가 true가 되지 못하는 경우가 있다.
 
-###### 공격 가능 시점은 종족별로 따로 판단한다. (예 저그는 오버로드 속도업이 된 이후 공격간다.)
+### 공격 가능 시점은 종족별로 따로 판단한다. (예 저그는 오버로드 속도업이 된 이후 공격간다.)
 
-###### 초반에 멀티에 해처리가 깨어지면 일꾼 밸랜싱이 안된다.
+### 초반에 멀티에 해처리가 깨어지면 일꾼 밸랜싱이 안된다.
 
-###### 어설프게 있는 유닛 앞마다으로 집결(tile size 20)
+### 어설프게 있는 유닛 앞마다으로 집결(tile size 20)
 
-###### 각종 업그레이트, 테크트리의 Type을 정리해야 한다.
+### 각종 업그레이트, 테크트리의 Type을 정리해야 한다.
 
-###### 적의 메인 베이스를 못찾았을때 를 대비 해야 한다.(모든 기능이 수행 안됨)
+### 적의 메인 베이스를 못찾았을때 를 대비 해야 한다.(모든 기능이 수행 안됨)
 
-###### 오버로드 회피
+### 오버로드 회피
 > for(Region region : BWTA.getRegions()) for(Chokepoint Chokepoint : region.getChokepoints()) List chokes.add(Chokepoint)
 
-###### 본진, 앞마당 defence시에 활용
+### 본진, 앞마당 defence시에 활용
 > for(Unit enemyUnit : MyBotModule.Broodwar.enemy().getUnits()) { tempDistance = unit.getDistance(enemyUnit.getPosition()); 
 > if (tempDistance < 6 * Config.TILE_SIZE) { nearEnemyUnitPosition = enemyUnit.getPosition(); }
 
-###### 정찰 일꾼 복귀 후, 다시 미네럴 일꾼으로 변하지 않는 오류 발생(basic bot 에러)
+### 정찰 일꾼 복귀 후, 다시 미네럴 일꾼으로 변하지 않는 오류 발생(basic bot 에러)
