@@ -1,6 +1,9 @@
-###### 긴급 - getClosestCanAttackUnitTypeToTarget 수정해야 한다. APM 폭주
+### 미네랄이 남고 있어도, 해당 상위 큐의 Type이 충족되지 않으면 빌드큐에 넣지 못한다.
+> Basic Bot의 버그
 
-###### 공격, 방어 상태 정리 예를 들면, 한참 공격 가고 있는데, 앞마당에 적군 특공대 진입
+### 긴급 - getClosestCanAttackUnitTypeToTarget 수정해야 한다. APM 폭주
+
+### 공격, 방어 상태 정리 예를 들면, 한참 공격 가고 있는데, 앞마당에 적군 특공대 진입
 
 ######  사거리 정리 http://www.todayhumor.co.kr/board/view.php?table=humorbest&no=85755
 
