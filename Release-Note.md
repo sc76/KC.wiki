@@ -1,3 +1,5 @@
+Release Note
+----
 ##### 2018-06-16 : <기능추가>
 controlCombatUnitType2(Unit)
 >히드라 cooldown 시간을 이용한 침 뿌리고, 도망가기 개선
@@ -53,48 +55,3 @@ controlCombatUnitType2(Unit)
 ##### 2018-06-10 : <기능이전>
 > 쩌러 Bot의 일부 유용한 기능과 Kata2 Bot을 merge함
 				
--------------------------------------------------------------------
-<TODO or Bug List>
-
-긴급 - getClosestCanAttackUnitTypeToTarget 수정해야 한다. global 변수로 
-
-앞마당 집결 시에, 성큰이 앞마당 해처리보다 뒤에 있으면 그냥 해처리 주변으로 모이게 한다.
-
-0. 공격, 방어 상태 정리
-	예를 들면, 한참 공격 가고 있는데, 앞마당에 적군 특공대 진입
-
-0. 사거리 정리
-	http://www.todayhumor.co.kr/board/view.php?table=humorbest&no=85755
-	
-1. handleGasWorkers의 가스 보정 분기 시점
-	- 가스 채취 드론 리밸런싱이 잘 안됨
-
-5. Lair가 가끔 중복 건설된다.
-6. isTimeToStartElimination가 true가 되지 못하는 경우가 있다.
-7. 공격 가능 시점은 종족별로 따로 판단한다.
-   (예 저그는 오버로드 속도업이 된 이후 공격간다.)
-8. 초반에 멀티에 해처리가 깨어지면 일꾼 밸랜싱이 안된다.
-9. 어설프게 있는 유닛 앞마다으로 집결(tile size 20)
-10. 각종 업그레이트, 테크트리의 Type을 정리해야 한다.
-11. 적의 메인 베이스를 못찾았을때 를 대비 해야 한다.(모든 기능이 수행 안됨)
-12. 오버로드 회피
-<pre><code>
-    for(Region region : BWTA.getRegions())
-		for(Chokepoint Chokepoint : region.getChokepoints())
-			List<Position> chokes.add(Chokepoint)
-</code></pre>			
-13. 본진, 앞마당 defence시에 활용
-<pre><code>
-	for(Unit enemyUnit : MyBotModule.Broodwar.enemy().getUnits()) {
-		tempDistance = unit.getDistance(enemyUnit.getPosition());
-		if (tempDistance < 6 * Config.TILE_SIZE) {
-			nearEnemyUnitPosition = enemyUnit.getPosition();
-		}
-</code></pre>
-14. 히드라 회피시에 본진과 가장 가까운 다른 히드라로 moveattack한다.
-15. 정찰 일꾼 복귀 후, 다시 미네럴 일꾼으로 변하지 않는 오류 발생(basic bot 에러)
-
-<DONE List>
-4. 일꾼이 지나다니는 곳에 건물을 건설하지 못하도록 해야 한다.(완료 config수정으로 해결)
-
-<pre>
