@@ -1,8 +1,6 @@
 
-> unit.getUnitsInWeaponRange(arg0)
-
-
-<pre><code>
+unit.getUnitsInWeaponRange(arg0)
+----
 int UnitAndUnitInfoMapSize = InformationManager.Instance().getUnitData(myPlayer).getUnitAndUnitInfoMap().size();
 Iterator<Integer> it = InformationManager.Instance().getUnitData(myPlayer).getUnitAndUnitInfoMap().keySet().iterator();
 while (it.hasNext()) {
@@ -15,4 +13,3 @@ while (it.hasNext()) {
 		System.out.println("["+ UnitAndUnitInfoMapSize + "]" + ui.getLastPosition() + ui.getUnitID() + " " + ui.getType() + " " + ui.getDistanceFromSelfMainBase() + " " + ui.getDistanceFromEnemyMainBase());
 	}
 }
-</code></pre>
