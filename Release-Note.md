@@ -1,3 +1,6 @@
+### 2018-06-12 : <버그수정>
+> Lair 갯수를 체크 할때는 Hive(completedUnitCount, incompleteUnitCount)도 같이 체크를 해야 한다.
+
 ### 2018-06-16 : <기능추가>
 > 뮤탈, 스커지, 울트라 생산 테스트 성공
 
