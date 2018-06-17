@@ -9,8 +9,13 @@
 > Basic Bot의 버그
 
 ### 긴급 - getClosestCanAttackUnitTypeToTarget 수정해야 한다. APM 폭주
+> UnitData에서 가장 가까운 히드라를 아예 미리 찾아 놓고, 계속 업데이트 하는 로직으로 변경해야 한다.
 
 ### 공격, 방어 상태 정리 예를 들면, 한참 공격 가고 있는데, 앞마당에 적군 특공대 진입
+> Combat, Defence 별로 세부 Position이 필요하고,
+
+> Combat, Defence를 서로 전환 하는 로직 보안 필요
+
 
 ###  사거리 정리 
 > http://www.todayhumor.co.kr/board/view.php?table=humorbest&no=85755
@@ -21,17 +26,23 @@
 ### 가스 채취 드론 리밸런싱이 잘 안됨
 
 ### Lair가 가끔 중복 건설된다.
+> 해결 된듯
 
 ### isTimeToStartElimination가 true가 되지 못하는 경우가 있다.
+> Elimination 시점에 대한 여러가지 check로 빨리 판단할 수 있게 해야 한다.
 
-### 공격 가능 시점은 종족별로 따로 판단한다. (예 저그는 오버로드 속도업이 된 이후 공격간다.)
+### 공격 가능 시점은 종족별로 따로 판단한다. 
+> 예 저그는 오버로드 속도업이 된 이후 공격간다.
 
 ### 초반에 멀티에 해처리가 깨어지면 일꾼 밸랜싱이 안된다.
+> 시뮬레이션이 필요
 
 ### 어설프게 멀리 있는 유닛 앞마다으로 집결(tile size 20)
 > 방어 모드시에는 방어지역에 집결해 있게 해야 한다.
 
 ### 적의 메인 베이스를 못찾았을때 를 대비 해야 한다.(모든 기능이 수행 안됨)
+> 정찰 가는 일꾼이나, 오버로드가 빠른 저격을 당했을 때 발생한다.
+> 정찰 유닛이 파괴 되었을 때, 후속 조치가 필요하다.
 
 ### 오버로드 회피
 > for(Region region : BWTA.getRegions()) for(Chokepoint Chokepoint : region.getChokepoints()) List chokes.add(Chokepoint)
