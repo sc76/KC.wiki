@@ -1,5 +1,6 @@
 ### 2018-06-12 : <버그수정>
 > Lair 갯수를 체크 할때는 Hive(completedUnitCount, incompleteUnitCount)도 같이 체크를 해야 한다.
+
 > (myPlayer.completedUnitCount(UnitType.Zerg_Lair) + 
 				myPlayer.completedUnitCount(UnitType.Zerg_Hive) +
 				myPlayer.incompleteUnitCount(UnitType.Zerg_Hive)) > 0
