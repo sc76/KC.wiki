@@ -1,7 +1,9 @@
 ----
 > unit.getUnitsInWeaponRange(arg0)
 ----
->	public void printUintData(){
+>	
+
+public void printUintData(){
 		
 		int UnitAndUnitInfoMapSize = InformationManager.Instance().getUnitData(myPlayer).getUnitAndUnitInfoMap().size();
 		Iterator<Integer> it = InformationManager.Instance().getUnitData(myPlayer).getUnitAndUnitInfoMap().keySet().iterator();
