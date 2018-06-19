@@ -7,12 +7,12 @@ unit.unloadAll(Position arg0);
 unit.unloadAll(Position arg0, Boolean arg0);
 </pre>
 ----
-> 
-
+ 
+<pre>
 unit.getUnitsInWeaponRange(arg0)
+</pre>
 ----
->	
-
+<pre>
 public void printUintData(){
 		
 		int UnitAndUnitInfoMapSize = InformationManager.Instance().getUnitData(myPlayer).getUnitAndUnitInfoMap().size();
@@ -29,3 +29,4 @@ public void printUintData(){
 		}
 		System.out.println();
 	}
+</pre>
