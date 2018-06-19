@@ -1,3 +1,7 @@
+### APM 상승 버그
+저글링 공격 시, targetPosition = closesAttackUnitOfPositionFromEnemyMainBase; 
+를 활용하면 APM이 급격히 올라가는 현상이 있다.
+
 ###  테크 및 업그레이드 전략 수립
 > 종족에 맞는 테크업 및 업그레이드 전략 수립
 
