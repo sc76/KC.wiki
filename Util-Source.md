@@ -13,20 +13,13 @@ unit.getUnitsInWeaponRange(arg0)
 </pre>
 ----
 <pre>
-public void printUintData(){
-		
-		int UnitAndUnitInfoMapSize = InformationManager.Instance().getUnitData(myPlayer).getUnitAndUnitInfoMap().size();
-		Iterator<Integer> it = InformationManager.Instance().getUnitData(myPlayer).getUnitAndUnitInfoMap().keySet().iterator();
-		while (it.hasNext()) {
-			UnitInfo ui = InformationManager.Instance().getUnitData(myPlayer).getUnitAndUnitInfoMap().get(it.next());
-			
-			if(ui.getType() != UnitType.Zerg_Zergling) continue;
-			
-			if (ui.getType().canAttack()){
-				if(ui.getType().isWorker()) continue;
-				System.out.println("["+ UnitAndUnitInfoMapSize + "]" + ui.getLastPosition() + ui.getUnitID() + " " + ui.getType() + " " + ui.getDistanceFromSelfMainBase() + " " + ui.getDistanceFromEnemyMainBase());
-			}
-		}
-		System.out.println();
+for(Map.Entry<Integer,UnitInfo> unitInfoEntry : InformationManager.Instance().getUnitAndUnitInfoMap(enemyPlayer).entrySet()) {
+	UnitInfo enemyUnitInfo = unitInfoEntry.getValue(); 
+	if (enemyUnitInfo.getType().isWorker() == false && enemyUnitInfo.getType().canAttack() && enemyUnitInfo.getLastHealth() > 0) {
+		numberOfCompletedEnemyCombatUnit ++; 
 	}
+	if (enemyUnitInfo.getType().isWorker() == true ) {
+		numberOfCompletedEnemyWorkerUnit ++; 
+	}
+}
 </pre>
