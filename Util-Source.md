@@ -1,3 +1,10 @@
+unit.load(Unit arg0);
+unit.unload(Unit arg0);
+unit.unloadAll();
+unit.unloadAll(Boolean arg0);
+unit.unloadAll(Position arg0);
+unit.unloadAll(Position arg0, Boolean arg0);
+
 ----
 > 
 
