@@ -1,4 +1,8 @@
-### APM 상승 버그
+### KCSimulationManager에서 각 구역의 승패를 기록하여 Mode 변경
+> 각 false 값을 누적해서 계속 false가 나오면 CombatState를 defence모드로 변경한다.
+> 개별 전투에서 모두 패배를 기록하고 있다고 판단한다.
+
+### DEFENCE_POSITION
 > DEFENCE_POSITION 로직 작성해야함.
 
 ### APM 상승 버그
