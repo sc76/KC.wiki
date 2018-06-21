@@ -1,4 +1,5 @@
 ### KCTechTreeUp.java
+> && 조건으로 변경
 > (myPlayer.completedUnitCount(UnitType.Zerg_Lair) == 0 || myPlayer.incompleteUnitCount(UnitType.Zerg_Lair) == 0)
 
 ### handleGasWorkers()
