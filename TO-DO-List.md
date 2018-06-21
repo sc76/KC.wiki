@@ -4,6 +4,8 @@
 
 ### DEFENCE_POSITION
 > DEFENCE_POSITION 로직 작성해야함.
+> 글로벌 판단하여, 할당해야 한다.
+> 현재는 commandMyCombatUnitToDefense() 서만 갱신하고 있음
 
 ### APM 상승 버그
 > 저글링 공격 시, targetPosition = closesAttackUnitOfPositionFromEnemyMainBase; 
