@@ -1,3 +1,6 @@
+### 공격시 체력이 작게 남은 유닛을 먼저 공격 한다.
+
+
 ### 미네랄 일꾼의 가장 가까운 Depot을 찾을 때
 > GroundDistance인지 확인해봐야 한다, 아마 AirDistance로 찾는거 같음(Basic Bot에러)
 
