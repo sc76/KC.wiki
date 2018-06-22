@@ -1,3 +1,7 @@
+### 2018-06-22 : <기능추가>
+> 공격시, 주변 적군 병력 확인해서, 유리한지 불리한지 판단하는 메소드 추가(canAttackNow)
+> KCSimulationManager.canAttackNow(List<Unit> Units)
+
 ### 2018-06-19 : <버그 수정>
 > APM 이 급격히 올라가는 시점은 저글링 공격시, targetPosition = TARGET_POSITION; 를 할당할 때 발생한다.
 > 일단, targetPosition = TARGET_POSITION; 으로만 포지션을 잡도록 수정.
