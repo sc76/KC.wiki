@@ -1,3 +1,7 @@
+### 미네랄 일꾼의 가장 가까운 Depot을 찾을 때
+> GroundDistance인지 확인해봐야 한다, 아마 AirDistance로 찾는거 같음(Basic Bot에러)
+
+
 ### KCSimulationManager에서 각 구역의 승패를 기록하여 Mode 변경
 > 각 false 값을 누적해서 계속 false가 나오면 CombatState를 defence모드로 변경한다.
 > 개별 전투에서 모두 패배를 기록하고 있다고 판단한다.
