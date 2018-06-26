@@ -1,3 +1,5 @@
+### commandMyCombatUnitToEliminate 에서 오버로드 등 special unit을 움직이게 해야한다.
+
 ### 골목 choke point에서는 빠르게 move할수 있어야 한다.
 
 ### 기본 건물이 부서졌을 경우 다시 건설을 해야한다.
