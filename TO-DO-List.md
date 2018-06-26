@@ -57,9 +57,9 @@
 ### 가스 채취 드론 리밸런싱이 잘 안됨
 
 ### Lair가 가끔 중복 건설된다.
-> 해결 된듯
+> .
 
-### isTimeToStartElimination가 true가 되지 못하는 경우가 있다.
+### (완료)isTimeToStartElimination가 true가 되지 못하는 경우가 있다.
 > Elimination 시점에 대한 여러가지 check로 빨리 판단할 수 있게 해야 한다.
 
 ### 공격 가능 시점은 종족별로 따로 판단한다. 
@@ -82,4 +82,4 @@
 > for(Unit enemyUnit : MyBotModule.Broodwar.enemy().getUnits()) { tempDistance = unit.getDistance(enemyUnit.getPosition()); 
 > if (tempDistance < 6 * Config.TILE_SIZE) { nearEnemyUnitPosition = enemyUnit.getPosition(); }
 
-### 정찰 일꾼 복귀 후, 다시 미네럴 일꾼으로 변하지 않는 오류 발생(basic bot 에러)
+### (완료)정찰 일꾼 복귀 후, 다시 미네럴 일꾼으로 변하지 않는 오류 발생(basic bot 에러)
