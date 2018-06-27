@@ -1,3 +1,6 @@
+### 2018-06-24 : <기능추가>
+> 디파일러의 swarm, plaque 공격 기능 추가
+
 ### 2018-06-22 : <기능추가>
 > 공격시, 주변 적군 병력 확인해서, 유리한지 불리한지 판단하는 메소드 추가(canAttackNow)
 > KCSimulationManager.canAttackNow(List<Unit> Units)
