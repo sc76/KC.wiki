@@ -1,3 +1,5 @@
+### 테란일 경우, hatchery의 burrow 기능을 활용해 보자
+
 ### commandMyCombatUnitToEliminate 에서 오버로드 등 special unit을 움직이게 해야한다.
 
 ### 골목 choke point에서는 빠르게 move할수 있어야 한다.
