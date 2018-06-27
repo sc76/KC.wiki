@@ -1,3 +1,5 @@
+### 6 드론, 원 서치 러쉬이면, 2:50초에 본진 도달한다. 어떻게 막을것인가?
+
 ### 테란일 경우, hatchery의 burrow 기능을 활용해 보자
 
 ### commandMyCombatUnitToEliminate 에서 오버로드 등 special unit을 움직이게 해야한다.
