@@ -83,7 +83,11 @@
 > for(Region region : BWTA.getRegions()) for(Chokepoint Chokepoint : region.getChokepoints()) List chokes.add(Chokepoint)
 
 ### 본진, 앞마당 defence시에 활용
-> for(Unit enemyUnit : MyBotModule.Broodwar.enemy().getUnits()) { tempDistance = unit.getDistance(enemyUnit.getPosition()); 
-> if (tempDistance < 6 * Config.TILE_SIZE) { nearEnemyUnitPosition = enemyUnit.getPosition(); }
+```
+for(Unit enemyUnit : MyBotModule.Broodwar.enemy().getUnits()) { tempDistance = unit.getDistance(enemyUnit.getPosition());  
+```
+```
+if (tempDistance < 6 * Config.TILE_SIZE) { nearEnemyUnitPosition = enemyUnit.getPosition(); }  
+```
 
 ### (완료)정찰 일꾼 복귀 후, 다시 미네럴 일꾼으로 변하지 않는 오류 발생(basic bot 에러)
