@@ -80,7 +80,11 @@
 > 정찰 유닛이 파괴 되었을 때, 후속 조치가 필요하다.
 
 ### 오버로드 회피
-> for(Region region : BWTA.getRegions()) for(Chokepoint Chokepoint : region.getChokepoints()) List chokes.add(Chokepoint)
+```
+for(Region region : BWTA.getRegions()) 
+    for(Chokepoint Chokepoint : region.getChokepoints()) 
+        List chokes.add(Chokepoint)  
+```
 
 ### 본진, 앞마당 defence시에 활용
 ```
