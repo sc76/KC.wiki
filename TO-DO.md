@@ -1,3 +1,5 @@
+### numberOfMyCombatUnitTrainingBuilding은 기본 4 이고, starting poing 하나씩 확장할 때마다, +2 증가한다.
+
 ### 초반 일꾼도 정찰 가자
 
 ### 6 드론, 원 서치 러쉬이면, 2:50초에 본진 도달한다. 어떻게 막을것인가?
