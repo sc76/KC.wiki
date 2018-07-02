@@ -1,3 +1,6 @@
+### nextTargetIndexOfBuildOrderArray 가 lock이 걸린다.
+> 예를 들면, 럴커를 만들시점인데, 히드라가 하나도 없으면 lock이 걸린다.
+
 ### 초기 이니셜 빌드가 끝나기 전에 앞마당 공격 당하면 lock이 걸린다.
 제일 상위의 item이 ture 값이면 해소를 해줘야 한다.
 
