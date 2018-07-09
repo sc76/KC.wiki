@@ -1,3 +1,14 @@
+```
+for(Region region : BWTA.getRegions())
+{
+	// C++ : for (std.set<BWTA.Chokepoint*>.const_iterator c = (*r).getChokepoints().begin(); c != (*r).getChokepoints().end(); c++)
+	for(Chokepoint Chokepoint : region.getChokepoints())
+	{
+		red1.add(Chokepoint.getSides().first);
+		red2.add(Chokepoint.getSides().second);
+	}
+}
+```
 <pre>
 unit.load(Unit arg0);
 unit.unload(Unit arg0);
