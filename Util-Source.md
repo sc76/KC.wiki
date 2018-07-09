@@ -1,4 +1,9 @@
 ```
+MyBotModule.Broodwar.drawLineMap(unit.getPosition(), targetUnit.getTargetPosition(), Color.Red);  
+```
+
+
+```
 for(Region region : BWTA.getRegions())
 {
 	// C++ : for (std.set<BWTA.Chokepoint*>.const_iterator c = (*r).getChokepoints().begin(); c != (*r).getChokepoints().end(); c++)
