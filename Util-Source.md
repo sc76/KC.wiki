@@ -1,4 +1,10 @@
 ```
+MyBotModule.Broodwar.self().getUnits() //보이는 모든 아군유닛가져오기
+MyBotModule.Broodwar.enemy().getUnits() //보이는 모든 적군유닛가져오기
+MyBotModule.Broodwar.getUnitsInRadius(position,radius) //position 주위 반경 radius 안에있는 모든적,아군,중립유닛가져오기
+```
+
+```
 MyBotModule.Broodwar.drawLineMap(unit.getPosition(), targetUnit.getTargetPosition(), Color.Red);  
 ```
 
