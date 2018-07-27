@@ -1,3 +1,6 @@
+## 세계 랭킹 bot
+> https://www.cs.mun.ca/~dchurchill/starcraftaicomp/2017/bots/  
+
 ## 긴급 방어 지역 체크
 > 본진에 가까이 적이 체크 되면 긴급 방어 지역 설정
 
