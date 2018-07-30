@@ -71,3 +71,28 @@ if(enemyRace == Race.Protoss){
 		}else if(enemyRace == Race.Terran){
 			
 		}
+
+
+-----
+
+		//////////////////////////////////////////////////////////////////////////////////////////////////////////////
+		// sc76.choi 레어 두번 가는 오류 해결
+		int remainingBuildTime = 0;
+		Unit cancleLairUnit = null;
+		if(myPlayer.incompleteUnitCount(UnitType.Zerg_Lair) > 1){
+			System.out.println("two lair!!!");
+			
+			for(Unit unit : myPlayer.getUnits()){
+				if(unit.isMorphing() && unit.getType() == UnitType.Zerg_Lair){
+					if(remainingBuildTime < unit.getRemainingBuildTime()){
+						remainingBuildTime = unit.getRemainingBuildTime();
+						cancleLairUnit = unit;
+					}
+				}
+			}
+			
+			if(cancleLairUnit.canCancelMorph()){
+				cancleLairUnit.cancelMorph();
+				System.out.println("cancel lair!!! " + cancleLairUnit.getID());
+			}
+		}
