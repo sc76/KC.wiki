@@ -4,3 +4,12 @@ seqBuildOrderStep = 20;
 
 
 	public static int necessaryNumberOfCombatUnitType1AgainstTerran = 8; // 저글링  
+
+
+								if(unit.getDistance(DEFENCE_POSITION) > Config.TILE_SIZE*5){
+									commandUtil.move(unit, DEFENCE_POSITION);
+								}else{
+									commandUtil.attackMove(unit, DEFENCE_POSITION);
+								}    
+
+  
