@@ -13,3 +13,6 @@ seqBuildOrderStep = 20;
 								}    
 
   
+
+buildstate : init_only_zealot10
+가스 1로 하고 멈추고, 성큰 늘여야 한다.
