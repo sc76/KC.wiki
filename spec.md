@@ -1,3 +1,3 @@
-CombatState.defenseMode
-시에 defence_position과 가까이 있으면, attackmove이고, 조금이라도 멀리 있으면, 그냥 move로
-본진에 유닛을 모은다.
+seqBuildOrderStep = 20;
+				strBuildOrderStep = "T 20";
+				buildOrderArrayOfMyCombatUnitType = new int[]{3, 1, 3, 2, 3, 1, 2, 3, 1, 2, 3, 3}; 	// 저글링 히드라 히드라 럴커 뮤탈 뮤탈
