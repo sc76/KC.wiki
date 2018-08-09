@@ -4,6 +4,25 @@
 ## P 100
 > 뮤탈 숫자 조건 제거
 
+## 공격시점 판단에 고급 유닛 추가
+
+```
+				// 저글링 + 히드라
+				if(myCombatUnitType1List.size() >= necessaryNumberOfCombatUnitType1
+					&& myCombatUnitType2List.size() >= necessaryNumberOfCombatUnitType2){
+					isNecessaryNumberOfCombatUnitType = true;
+				}
+				// 히드라				
+				else if(myCombatUnitType2List.size() >= necessaryNumberOfCombatUnitType2){
+					isNecessaryNumberOfCombatUnitType = true;
+				}
+				// 저글링 + 럴커				
+				else if(myCombatUnitType1List.size() >= necessaryNumberOfDefenceUnitType1
+						&& myCombatUnitType3List.size() >= necessaryNumberOfCombatUnitType3){
+					isNecessaryNumberOfCombatUnitType = true;
+				}
+```
+
 
 ## 긴급 방어 지역 체크
 > 본진에 가까이 적이 체크 되면 긴급 방어 지역 설정
