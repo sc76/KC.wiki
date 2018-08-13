@@ -1,4 +1,7 @@
 ```
+					if (enemyUnit.getType().isFlyingBuilding()) continue;
+
+
 	void excuteTemp(){
 		if(DEBUG) {
 			
