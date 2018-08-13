@@ -1,3 +1,5 @@
+프로토스 일때, 럴커 먼저 가고, 초기 빌드오더에서 저글링 뺀다.
+
 ```
 					if (enemyUnit.getType().isFlyingBuilding()) continue;
 
