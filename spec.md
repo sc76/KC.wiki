@@ -14,4 +14,24 @@
 			MyBotModule.Broodwar.drawTextMap(lurkerDefenceBuildingPos4.toPosition(), "4");
 		}
 	}
+
+
+	private Unit findAttackTargetForMainDefence() {
+		
+		Unit target = null;
+//		if(enemyUnitForMainDefence == null){
+		    for (Unit unit : MyBotModule.Broodwar.enemy().getUnits()) {
+		    	if(unit.getDistance(myMainBaseLocation.getPoint()) <= Config.TILE_SIZE*15){
+		    		if(unit.getType().canAttack() || unit.getType().isFlyer()) {
+		    			target = unit;
+		    			break;
+		    		}
+		    	}
+		    }
+		    return target;
+//		}else{
+//			return enemyUnitForMainDefence;
+//		}
+	}
+
 ```
