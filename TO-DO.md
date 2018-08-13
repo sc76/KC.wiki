@@ -1,8 +1,9 @@
 ## 세계 랭킹 bot
 > https://www.cs.mun.ca/~dchurchill/starcraftaicomp/2017/bots/  
 
-## P 100
-> 뮤탈 숫자 조건 제거
+## 테란 대비
+> zergling 6마리 적진 앞마당 burrow
+> 
 
 ## 공격시점 판단에 고급 유닛 추가
 
