@@ -2,3 +2,5 @@
 
 if(myCombatUnitType2List.size() >= 20) return true;
 
+
+드라곤8시에 빠른 확장 가능?
